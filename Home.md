@@ -19,7 +19,7 @@ NotenKeeは、テキストファイルのデータをExcelのシートに貼り�
 
 
 # 開発環境・動作確認について
-Visual Studio 2019条でC#.Netでコードを作成しています。
+IDEとしてVisual Studio 2019を使用して、プログラム言語はC#でプログラミングしています。
 また、Windows 10で動作確認しています。
 アプリケーションの実行には、.NetFrameworkが必要です。
 
