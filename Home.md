@@ -31,8 +31,9 @@ IDEとしてVisual Studio 2019を使用してます。
 アプリケーションの実行には、.NetFrameworkが必要です。
 
 テストフレームワークとして、MS-Testを使用しています。
+Microsoft 365のExcelを使用して作成されたBookの内容を確認しています。
 
-プロジェクトでは、下記のライブラリを使用しています。
+本プロジェクトでは、下記のライブラリを使用しています。
 * ClosedXML
 * CsvHelper
 * coverlet.collector
