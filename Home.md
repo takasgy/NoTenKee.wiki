@@ -40,9 +40,9 @@ Microsoft 365のExcelを使用して作成されたBookの内容を確認して�
 
 Visual Studioを使用している場合、NuGetパッケージマネージャーのパッケージマネージャーコンソールより、ライブラリを取得してください。
 コマンドは下記のとおりです。
-``
-PM> Install-Package ClosedXML<br>
-PM> Install-Package System.Text.Encoding.CodePages<br>
-PM> Install-Package CsvHelper<br>
-``
+```
+PM> Install-Package ClosedXML 
+PM> Install-Package System.Text.Encoding.CodePages 
+PM> Install-Package CsvHelper
+```
 
