@@ -78,13 +78,24 @@ namespace NotenKeeDemo
             Console.WriteLine("Hello World!");
             NotenKee ntk = new NotenKee();      // NotenKeeのオブジェクト生成
             string[] param = {
-                @"C:\workspace\NoTenKee\xml\NoTenkee_environment.xml",
-                @"C:\workspace\NoTenKee\xml\Excel_Report_N1.xml",
-                @"C:\workspace\NoTenKee\input\testData.csv",
-                @"C:\workspace\NoTenKee\output\NotenKeeDemo" };
+                @"C:\workspace\NoTenKee\xml\NoTenkee_environment.xml",  // ①環境設定ファイル
+                @"C:\workspace\NoTenKee\xml\Excel_Report_N1.xml",       // ②帳票定義ファイル
+                @"C:\workspace\NoTenKee\input\testData.csv",            // ③入力データ
+                @"C:\workspace\NoTenKee\output\NotenKeeDemo" };         // ④Exce出力先パス
             ntk.Execute(param);                 // NotenKeeでExcelの生成
         }
     }
 }
 
 ```
+# 実行時のパラメタについて
+
+NotenKeeのExecuteメソッドの引数に指定する値について説明します。
+
+## ①環境設定ファイル
+
+## ②帳票定義ファイル
+
+## ③入力データ
+
+## ④Exce出力先パス
