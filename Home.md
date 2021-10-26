@@ -21,7 +21,6 @@ NotenKeeは、テキストファイルのデータをExcelのシートに貼り�
 キーとなるデータを指定することでシートやブックを切り替えるタイミングを指定することができます。
 また、貼り付けるデータの書式(日付、時刻や数値)が可能です。
 
-
 # 開発環境・動作確認について
 IDEとしてVisual Studio 2019を使用してます。
 
@@ -32,6 +31,11 @@ IDEとしてVisual Studio 2019を使用してます。
 
 テストフレームワークとして、MS-Testを使用しています。
 Microsoft 365のExcelを使用して作成されたBookの内容を確認しています。
+
+# NotenKeeプロジェクトの入手
+
+Githubから本プロジェクトをダウンロードしてください。
+Visual Studioで当プロジェクトを開いてください。
 
 本プロジェクトでは、下記のライブラリを使用しています。
 * ClosedXML
@@ -45,4 +49,42 @@ PM> Install-Package ClosedXML
 PM> Install-Package System.Text.Encoding.CodePages 
 PM> Install-Package CsvHelper
 ```
+エラーが無いことを確認して、プロジェクトをビルドしてください。
 
+## NotenKeeの利用について
+
+Visual Studioで新規のプロジェクトを作成してください。
+今回は、NotenKeeDemoとしています。
+
+ソリューションエクスプローラの[依存関係]で[プロジェクトの参照の追加...]を選択してください。
+
+[参照]でNoTenKee.dllを参照設定してください。
+
+[依存関係]-[アセンブリ]-[NoTenKee]となっていることを確認してください。
+
+NotenKeeDemoプロジェクトのProgram.csを下記のように記述します。
+
+```C#
+
+using System;
+using NoTenKee;             // NotenKeeの参照設定
+
+namespace NotenKeeDemo
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hello World!");
+            NotenKee ntk = new NotenKee();      // NotenKeeのオブジェクト生成
+            string[] param = {
+                @"C:\workspace\NoTenKee\xml\NoTenkee_environment.xml",
+                @"C:\workspace\NoTenKee\xml\Excel_Report_N1.xml",
+                @"C:\workspace\NoTenKee\input\testData.csv",
+                @"C:\workspace\NoTenKee\output\NotenKeeDemo" };
+            ntk.Execute(param);                 // NotenKeeでExcelの生成
+        }
+    }
+}
+
+```
