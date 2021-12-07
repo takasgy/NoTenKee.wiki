@@ -100,8 +100,8 @@ NotenKeeのExecuteメソッドの引数に指定する値について説明し�
 <?xml version="1.0" encoding="UTF-8"?>
 <env>
 	<path>
-		<template_path>C:\\NoTenKee\\template\</template_path>
-		<temporary_path>C:\\NoTenKee\\temporary\</temporary_path>
+		<template_path>C:\\NoTenKee\\template</template_path>
+		<temporary_path>C:\\NoTenKee\\temporary</temporary_path>
 	</path>
 </env>
 ```
