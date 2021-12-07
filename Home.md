@@ -96,13 +96,15 @@ NotenKeeのExecuteメソッドの引数に指定する値について説明し�
 システムが動作する環境を定義したファイルです。
 記述例は下記のとおりです。
 
-`<?xml version="1.0" encoding="UTF-8"?>
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
 <env>
 	<path>
 		<template_path>C:\\NoTenKee\\template\</template_path>
 		<temporary_path>C:\\NoTenKee\\temporary\</temporary_path>
 	</path>
-</env>`
+</env>
+```
 
 環境設定ファイルで使用するタグは下記のとおりです。
 * env
