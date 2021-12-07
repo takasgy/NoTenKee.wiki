@@ -78,10 +78,10 @@ namespace NotenKeeDemo
             Console.WriteLine("Hello World!");
             NotenKee ntk = new NotenKee();      // NotenKeeのオブジェクト生成
             string[] param = {
-                @"C:\workspace\NoTenKee\xml\NoTenkee_environment.xml",  // ①環境設定ファイル
-                @"C:\workspace\NoTenKee\xml\Excel_Report_N1.xml",       // ②帳票定義ファイル
-                @"C:\workspace\NoTenKee\input\testData.csv",            // ③入力データ
-                @"C:\workspace\NoTenKee\output\NotenKeeDemo" };         // ④Exce出力先パス
+                @"C:\workspace\NoTenKee\xml\NoTenkee_environment.xml",  // (1)環境設定ファイル
+                @"C:\workspace\NoTenKee\xml\Excel_Report_N1.xml",       // (2)帳票定義ファイル
+                @"C:\workspace\NoTenKee\input\testData.csv",            // (3)入力データ
+                @"C:\workspace\NoTenKee\output\NotenKeeDemo" };         // (4)Exce出力先パス
             ntk.Execute(param);                 // NotenKeeでExcelの生成
         }
     }
@@ -92,10 +92,39 @@ namespace NotenKeeDemo
 
 NotenKeeのExecuteメソッドの引数に指定する値について説明します。
 
-## ①環境設定ファイル
+## (1) 環境設定ファイル
+システムが動作する環境を定義したファイルです。
+記述例は下記のとおりです。
 
-## ②帳票定義ファイル
+`<?xml version="1.0" encoding="UTF-8"?>
+<env>
+	<path>
+		<template_path>C:\\NoTenKee\\template\</template_path>
+		<temporary_path>C:\\NoTenKee\\temporary\</temporary_path>
+	</path>
+</env>`
 
-## ③入力データ
+環境設定ファイルで使用するタグは下記のとおりです。
+* env
+環境設定を記載するタグです。
 
-## ④Exce出力先パス
+* path
+環境設定にまつわるフォルダ、ファイルのパスを指定するタグです。
+
+* template_path
+帳票の書式を格納するテンプレートファイルのパスを指定します。
+
+* temporary_path
+帳票データを作成する際に使用する、一時的なデータ格納フォルダを指定します。
+
+## (2) 帳票定義ファイル
+帳票の出力形式やテンプレートファイルと入力データの出力位置の関連付けなどを指定します。
+詳細については、別途記載します。
+
+## (3) 入力データ
+帳票に出力するデータが可能されたファイルとファイルを格納しているパスを指定します。
+入力データは、CSV形式のファイル(以降、CSVファイル)とします。
+CSVファイルの文字コード、ヘッダの有無やデリミタ、クォートについては、帳票定義ファイルで指定します。
+
+## (4) Exce出力先パス
+帳票データが格納されたExcelのBook形式ファイルの格納先を指定します。
